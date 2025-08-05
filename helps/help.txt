@@ -35,6 +35,26 @@ simple.hpp
             常量定义标志  
     示例 : 
         simple.hpp-example.cpp
+stdio.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 是
+    类定义 : 
+        class in 
+            定义输入流 
+        class out 
+            定义输出流 
+    函数定义 : 
+        in& operator >> (in& si, T& var)
+            定义读入变量 
+        out& operator << (out& so, T var)
+            定义输出量 
+    变量定义 : 
+        static in easyin;
+            实例化输入流
+        static out easyout;
+            实例化输出流 
+    示例 : 
+        stdio.hpp-example.cpp
 ----------    循环    ----------
 range.hpp 
     包含于 easycoding.hpp : 是
