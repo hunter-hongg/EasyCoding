@@ -1,0 +1,80 @@
+EasyCoding说明
+
+----------    基础    ----------
+simple.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 是
+    宏定义 : 
+        #define IMPORT(space) using namespace space;
+            导入指定命名空间
+        #define IF if (
+            if分支语句
+        #define ELIF } else if (
+            elif多分支语句
+        #define ELSE } else {
+            else双分支或多分支语句
+        #define THEN ) {
+            跟在if/elif条件后
+        #define FI }
+            if分支语句结束标志
+        #define WHILE while (
+            while循环起始标志
+        #define FOR for (
+            for循环起始标志
+        #define UNTIL while ( !
+            until循环起始标志, 类似shell
+        #define DO ) {
+            跟在while/for/until循环条件或语句后
+        #define DONE }
+            循环结束标志
+        #define FUNC auto
+            函数定义标志
+        #define VAR auto
+            变量定义标志
+        #define CONST const auto
+            常量定义标志  
+    示例 : 
+        simple.hpp-example.cpp
+----------    循环    ----------
+range.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 否
+    宏定义 : 
+        #define foreachin(var,container) for(const auto& var: container)
+            遍历容器
+    函数定义 : 
+        std::vector<int> range(int end);
+            类似Python中的range(a), 返回vector
+        std::vector<int> range(int start, int end);
+            类似Python中的range(a,b), 返回vector 
+        std::vector<int> range(int start, int end, int step);
+            类似Python中的range(a,b,c), 返回vector 
+    示例 : 
+        range.hpp-example.cpp
+----------    工具    ----------
+timer.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 否
+    类定义 : 
+        class Timer 
+            定义计时器类 
+    函数定义 : 
+        Timer::Timer():is_start(0),how_long(std::chrono::milliseconds(0)) {};
+            初始化计时器类
+        int Timer::start();
+            开始计时
+        int Timer::stop();
+            结束计时
+        long long Timer::get_milliseconds();
+            获取计时毫秒, 需先结束计时
+        long long Timer::get_seconds();
+            获取计时秒数, 需先结束计时
+        long long to_minutes(long long seconds);
+            将秒数转换为分钟数 
+    示例 : 
+        timer.hpp-example.cpp 
+----------    总体    ----------
+easycoding.hpp
+    包含了常用的头文件, 定义EasyCoding命名空间
+EasyCoding.hpp 
+    简单包含easycoding.hpp
