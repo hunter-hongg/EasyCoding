@@ -2,3 +2,5 @@
 release
 target
 test
+# include/easycoding.hpp
+include/EasyCoding.hpp
