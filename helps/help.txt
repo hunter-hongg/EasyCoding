@@ -44,9 +44,9 @@ stdio.hpp
         class out 
             定义输出流 
     函数定义 : 
-        in& operator >> (in& si, T& var)
+        in& operator > (in& si, T& var)
             定义读入变量 
-        out& operator << (out& so, T var)
+        out& operator < (out& so, T var)
             定义输出量 
     变量定义 : 
         static in easyin;
@@ -55,6 +55,24 @@ stdio.hpp
             实例化输出流 
     示例 : 
         stdio.hpp-example.cpp
+mathcomp.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 是
+    宏定义 : 
+        #define LT <
+            小于号, 类似shell的-lt
+        #define GT >
+            大于号, 类似shell的-gt
+        #define LE <=
+            小于等于号, 类似shell的-le 
+        #define GE >=
+            大于等于号, 类似shell的-ge 
+        #define EQ ==
+            等于号, 类似shell的-eq 
+        #define NE !=
+            不等于号, 类似shell的-ne 
+    示例 : 
+        mathcomp.hpp-example.cpp
 ----------    循环    ----------
 range.hpp 
     包含于 easycoding.hpp : 是

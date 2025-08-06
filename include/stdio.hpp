@@ -7,7 +7,7 @@ public:
     in() = default;
 };
 template<typename T>
-in& operator >> (in& si, T& var){
+in& operator > (in& si, T& var){
     std::cin >> var;
     return si;
 }
@@ -16,7 +16,7 @@ public:
     out() = default;
 };
 template<typename T>
-out& operator << (out& so, T var){
+out& operator < (out& so, T var){
     std::cout << var;
     return so;
 }

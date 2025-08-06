@@ -3,11 +3,11 @@
 IMPORT(EasyCoding);
 
 int main(){
-    easyout << 1 << " " << 10ll << ' ' << "\n" ; // 输出数据, 不能用endl
+    easyout < 1 < " " < 10ll < ' ' < "\n" ; // 输出数据, 不能用endl
     int invar;
-    easyout << "请输入数据: ";
-    easyin >> invar; // 输入数据
-    easyout << "输入数据为: " << invar << "\n";
+    easyout < "请输入数据: ";
+    easyin > invar; // 输入数据
+    easyout < "输入数据为: " < invar < "\n";
     return 0;
 }
 // 编译命令
