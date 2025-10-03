@@ -73,6 +73,31 @@ mathcomp.hpp
             不等于号, 类似shell的-ne 
     示例 : 
         mathcomp.hpp-example.cpp
+typeint.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 是
+    类型定义 : 
+        定义类似Rust的
+            整数 : i8,i16,i32,i64
+            无符号 : u8,u16,u32,u64
+            浮点数 : f32,f64 
+    示例 : 
+        无
+panic.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 是
+    类定义 : 
+        class Panic 
+            定义panic类
+    宏定义 : 
+        #define PANIC(x) throw EasyCoding::Panic(x)
+            引起panic 
+        #define MAYPANIC try {
+            执行可能PANIC的代码
+        #define CATCHPANIC catch (Panic& e)
+            捕获Panic, 须IMPORT(EasyCoding)
+    示例 : 
+        panic.hpp-example.cpp
 ----------    循环    ----------
 range.hpp 
     包含于 easycoding.hpp : 是
@@ -111,6 +136,22 @@ timer.hpp
             将秒数转换为分钟数 
     示例 : 
         timer.hpp-example.cpp 
+rand.hpp 
+    包含于 easycoding.hpp : 是
+    仅头文件 : 是
+    类定义 :
+        class Rand 
+            定义随机数生成器类 
+    函数定义 : 
+        int Rand::operator() (int start,int end)
+            生成单个随机数 
+        std::deque<int> operator() (int start,int end,int number)
+            生成多个随机数 
+    变量定义 : 
+        Rand easyrnd;
+            实例化Rand类
+    示例 : 
+        rand.hpp-example.cpp 
 ----------    总体    ----------
 easycoding.hpp
     包含了常用的头文件, 定义EasyCoding命名空间
